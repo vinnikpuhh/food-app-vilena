@@ -1,1 +1,3 @@
-# food-app-vilena
+# food_app
+
+A new Flutter project.
